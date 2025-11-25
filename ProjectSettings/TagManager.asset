@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Platform
+  - Trophy
+  - EndFlag
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Wall
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 4078497885
+    locked: 0
+  - name: Traps
+    uniqueID: 1090067353
+    locked: 0
+  - name: Platform
+    uniqueID: 1269567207
+    locked: 0
+  - name: Items
+    uniqueID: 7494459
+    locked: 0
+  - name: Enemy
+    uniqueID: 2124355041
+    locked: 0
+  - name: Player
+    uniqueID: 2192976585
+    locked: 0
+  - name: Banner
+    uniqueID: 2142609311
+    locked: 0
